@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Birthday Surprise ❤️</title>
+<style>
+body{font-family:Arial,sans-serif;text-align:center;background:#ffe6f0;padding:40px;overflow:hidden}
+button{padding:14px 28px;font-size:20px;margin:10px;border:none;border-radius:14px;cursor:pointer}
+#noBtn{position:absolute}
+.card{max-width:700px;margin:auto}
+</style>
+</head>
+<body>
+<div class="card">
+<div id="page1">
+<h1>Do you wanna open this? ❤️</h1>
+<button onclick="nextPage()">YES</button>
+<button id="noBtn">NO</button>
+</div>
+
+<div id="page2" style="display:none;">
+<h1>Do you love me? 🥺❤️</h1>
+<button onclick="showBirthday()">YES</button>
+<button onclick="showBirthday()">YES</button>
+</div>
+
+<div id="page3" style="display:none;">
+<h1>🎉 HAPPY BIRTHDAY 🎉</h1>
+<h2>I LOVE YOU SO MUCH ❤️</h2>
+<p>I'm not here with you today, but I love you more than words can say.</p>
+<hr>
+<h3>My Letter</h3>
+<p>PASTE YOUR LETTER HERE LATER ❤️</p>
+</div>
+</div>
+
+<script>
+const noBtn=document.getElementById("noBtn");
+noBtn.addEventListener("mouseover",()=>{
+ noBtn.style.left=Math.random()*80+"%";
+ noBtn.style.top=Math.random()*80+"%";
+});
+function nextPage(){
+ document.getElementById("page1").style.display="none";
+ document.getElementById("page2").style.display="block";
+}
+function showBirthday(){
+ document.getElementById("page2").style.display="none";
+ document.getElementById("page3").style.display="block";
+}
+</script>
+</body>
+</html>
